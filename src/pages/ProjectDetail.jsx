@@ -38,7 +38,6 @@ export default function ProjectDetail() {
   usePageScroll(Boolean(p)&&!architecture);
   useEffect(()=>{
     setScreen(0);setArchitecture(null);window.scrollTo({top:0,behavior:'instant'});
-    document.title=p?`${p.title.replace('\n',' ')} — Yu Halyn`:'Project not found — Yu Halyn';
   },[id,p]);
   if(!p)return <main tabIndex={-1} id="main" className="container not-found"><h1>Project not found.</h1><Link to="/projects">프로젝트로 돌아가기</Link></main>;
   const original=caseStudies[id];

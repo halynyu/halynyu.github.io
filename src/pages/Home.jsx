@@ -7,7 +7,7 @@ import Contact from '../sections/Contact';
 const sections={about:About,projects:Projects,contact:Contact};
 export default function Home({section='home'}){
   const {hash}=useLocation();
-  useEffect(()=>{document.title=section==='home'?'Yu Halyn':`${section[0].toUpperCase()+section.slice(1)} — Yu Halyn`;window.scrollTo({top:0,behavior:'instant'});},[section]);
+  useEffect(()=>{window.scrollTo({top:0,behavior:'instant'});},[section]);
   const legacy=hash.slice(1);
 
   if(section==='experience'||(section==='home'&&legacy==='experience'))return <Navigate to="/about" replace/>;
