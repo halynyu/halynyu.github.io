@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 880" role="img" aria-labelledby="title"><title id="title">AXIOM 챗봇 · 질문 분류, Agent 식별, 근거 조회와 검증</title><defs><marker id="end" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#51616c"/></marker></defs><rect width="1060" height="880" fill="white"/><g font-family="Pretendard, Malgun Gothic, sans-serif" text-anchor="middle">
+<path d="M510 67V99" fill="none" stroke="#51616c" stroke-width="1.6" marker-end="url(#end)"/>
+<path d="M384 132H125V204" fill="none" stroke="#51616c" stroke-width="1.6" marker-end="url(#end)"/>
+<path d="M510 164V204" fill="none" stroke="#51616c" stroke-width="1.6" marker-end="url(#end)"/>
+<path d="M636 132H800V204" fill="none" stroke="#51616c" stroke-width="1.6" marker-end="url(#end)"/>
+<path d="M800 250V287" fill="none" stroke="#51616c" stroke-width="1.6" marker-end="url(#end)"/>
+<path d="M920 320H963V393" fill="none" stroke="#51616c" stroke-width="1.6" marker-end="url(#end)"/>
+<path d="M800 352V393" fill="none" stroke="#51616c" stroke-width="1.6" marker-end="url(#end)"/>
+<path d="M680 320H512V382" fill="none" stroke="#51616c" stroke-width="1.6" marker-end="url(#end)"/>
+<path d="M410 415H300V492" fill="none" stroke="#51616c" stroke-width="1.6" marker-end="url(#end)"/>
+<path d="M300 538V551H512V447" fill="none" stroke="#51616c" stroke-width="1.6" marker-end="url(#end)"/>
+<path d="M512 447V601" fill="none" stroke="#51616c" stroke-width="1.6" marker-end="url(#end)"/>
+<path d="M614 415H653V492" fill="none" stroke="#51616c" stroke-width="1.6" marker-end="url(#end)"/>
+<path d="M800 439V584H623V602" fill="none" stroke="#51616c" stroke-width="1.6" marker-end="url(#end)"/>
+<path d="M405 227H208V625H398" fill="none" stroke="#51616c" stroke-width="1.6" marker-end="url(#end)"/>
+<path d="M510 648V690" fill="none" stroke="#51616c" stroke-width="1.6" marker-end="url(#end)"/>
+<path d="M390 722H321V653H398" fill="none" stroke="#51616c" stroke-width="1.6" marker-end="url(#end)"/>
+<path d="M510 754V810" fill="none" stroke="#51616c" stroke-width="1.6" marker-end="url(#end)"/>
+<path d="M630 722H813V810" fill="none" stroke="#51616c" stroke-width="1.6" marker-end="url(#end)"/>
+<rect x="417.5" y="21" width="185" height="46" rx="9" fill="#e8edfc" stroke="#92a2b1"/>
+<text x="510" y="49" font-size="17" fill="#22333e" stroke="white" stroke-width="3" paint-order="stroke">사용자 질문</text>
+<path d="M510 100l126 32 -126 32 -126 -32Z" fill="#fff4cd" stroke="#9c934f"/>
+<text x="510" y="137" font-size="17" fill="#22333e" stroke="white" stroke-width="3" paint-order="stroke">질문 유형 분류</text>
+<rect x="47.5" y="204" width="155" height="46" rx="9" fill="#e8edfc" stroke="#92a2b1"/>
+<text x="125" y="232" font-size="17" fill="#22333e" stroke="white" stroke-width="3" paint-order="stroke">바로 답변</text>
+<rect x="405" y="204" width="210" height="46" rx="9" fill="#e1f2e6" stroke="#92a2b1"/>
+<text x="510" y="232" font-size="17" fill="#22333e" stroke="white" stroke-width="3" paint-order="stroke">서비스 가이드 조회</text>
+<rect x="684" y="204" width="232" height="46" rx="9" fill="#e8edfc" stroke="#92a2b1"/>
+<text x="800" y="232" font-size="17" fill="#22333e" stroke="white" stroke-width="3" paint-order="stroke">대화 맥락 수집</text>
+<path d="M800 288l120 32 -120 32 -120 -32Z" fill="#fff4cd" stroke="#9c934f"/>
+<text x="800" y="325" font-size="17" fill="#22333e" stroke="white" stroke-width="3" paint-order="stroke">대상 Agent 식별</text>
+<rect x="880.5" y="393" width="165" height="46" rx="9" fill="#e8edfc" stroke="#92a2b1"/>
+<text x="963" y="421" font-size="17" fill="#22333e" stroke="white" stroke-width="3" paint-order="stroke">사용자에게 되묻기</text>
+<rect x="726" y="393" width="148" height="46" rx="9" fill="#e1f2e6" stroke="#92a2b1"/>
+<text x="800" y="421" font-size="17" fill="#22333e" stroke="white" stroke-width="3" paint-order="stroke">기능별 조회</text>
+<path d="M512 383l102 32 -102 32 -102 -32Z" fill="#fff4cd" stroke="#9c934f"/>
+<text x="512" y="420" font-size="17" fill="#22333e" stroke="white" stroke-width="3" paint-order="stroke">다음 조회 계획</text>
+<rect x="197" y="492" width="206" height="46" rx="9" fill="#e1f2e6" stroke="#92a2b1"/>
+<text x="300" y="520" font-size="17" fill="#22333e" stroke="white" stroke-width="3" paint-order="stroke">허용된 조회 도구 실행</text>
+<rect x="574" y="492" width="158" height="46" rx="9" fill="#e8edfc" stroke="#92a2b1"/>
+<text x="653" y="520" font-size="17" fill="#22333e" stroke="white" stroke-width="3" paint-order="stroke">자료 부족 안내</text>
+<rect x="398" y="602" width="224" height="46" rx="9" fill="#e8edfc" stroke="#92a2b1"/>
+<text x="510" y="630" font-size="17" fill="#22333e" stroke="white" stroke-width="3" paint-order="stroke">근거로 답변 작성</text>
+<path d="M510 690l120 32 -120 32 -120 -32Z" fill="#fff4cd" stroke="#9c934f"/>
+<text x="510" y="727" font-size="17" fill="#22333e" stroke="white" stroke-width="3" paint-order="stroke">답변 규칙 검사</text>
+<rect x="392.5" y="812" width="235" height="46" rx="9" fill="#e8edfc" stroke="#92a2b1"/>
+<text x="510" y="840" font-size="17" fill="#22333e" stroke="white" stroke-width="3" paint-order="stroke">답변과 사용한 근거 반환</text>
+<rect x="726" y="812" width="174" height="46" rx="9" fill="#e8edfc" stroke="#92a2b1"/>
+<text x="813" y="840" font-size="17" fill="#22333e" stroke="white" stroke-width="3" paint-order="stroke">응답 한계 안내</text>
+<text x="180" y="126" font-size="14" fill="#22333e" stroke="white" stroke-width="3" paint-order="stroke">일반 대화</text>
+<text x="550" y="190" font-size="14" fill="#22333e" stroke="white" stroke-width="3" paint-order="stroke">이용 안내</text>
+<text x="771" y="126" font-size="14" fill="#22333e" stroke="white" stroke-width="3" paint-order="stroke">Agent 관련 질문</text>
+<text x="955" y="366" font-size="14" fill="#22333e" stroke="white" stroke-width="3" paint-order="stroke">대상 모호</text>
+<text x="850" y="378" font-size="14" fill="#22333e" stroke="white" stroke-width="3" paint-order="stroke">단일 의도</text>
+<text x="593" y="313" font-size="14" fill="#22333e" stroke="white" stroke-width="3" paint-order="stroke">복합 의도</text>
+<text x="337" y="407" font-size="14" fill="#22333e" stroke="white" stroke-width="3" paint-order="stroke">추가 조회</text>
+<text x="394" y="546" font-size="14" fill="#22333e" stroke="white" stroke-width="3" paint-order="stroke">결과 반영</text>
+<text x="657" y="461" font-size="14" fill="#22333e" stroke="white" stroke-width="3" paint-order="stroke">근거 없음</text>
+<text x="554" y="576" font-size="14" fill="#22333e" stroke="white" stroke-width="3" paint-order="stroke">근거 확보</text>
+<text x="853" y="471" font-size="14" fill="#22333e" stroke="white" stroke-width="3" paint-order="stroke">검색 · 비교 · 분석 · 추천</text>
+<text x="365" y="712" font-size="14" fill="#22333e" stroke="white" stroke-width="3" paint-order="stroke">수정 필요</text>
+<text x="542" y="787" font-size="14" fill="#22333e" stroke="white" stroke-width="3" paint-order="stroke">통과</text>
+<text x="789" y="715" font-size="14" fill="#22333e" stroke="white" stroke-width="3" paint-order="stroke">재시도 한도 초과</text>
+</g></svg>

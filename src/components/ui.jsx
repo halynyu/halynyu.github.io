@@ -18,4 +18,4 @@ export function Reveal({children,className=''}) {
     </motion.div>
   );
 }
-export function Asset({path,alt,className='',loading='lazy'}){const url=assets[`../assets/${path}`];return url?<img className={`asset ${className}`} src={url} alt={alt} loading={loading}/>:<div className={`asset placeholder ${className}`} role="img" aria-label={`${alt} — 실제 이미지 미제공`}><ImageIcon size={24} strokeWidth={1}/><span>IMAGE REQUIRED</span><code>/assets/{path}</code></div>}
+export function Asset({path,alt,className='',loading='lazy'}){const url=path?.startsWith("https://raw.githubusercontent.com/") ? path : assets[`../assets/${path}`];return url?<img className={`asset ${className}`} src={url} alt={alt} loading={loading}/>:<div className={`asset placeholder ${className}`} role="img" aria-label={`${alt} — 실제 이미지 미제공`}><ImageIcon size={24} strokeWidth={1}/><span>IMAGE REQUIRED</span><code>/assets/{path}</code></div>}

@@ -1,4 +1,12 @@
 export const caseStudies = {
+  axiom: {
+    chapters: [
+      {title: '챗봇 아키텍처', overview: ['LangGraph로 질문 유형과 대상 Agent를 식별', '허용된 Neo4j 조회 → 근거 확인 → 답변 생성·검사']},
+      {title: '중복 탐색 아키텍처', overview: ['Qwen3-4B로 목적·기능·처리 대상을 구조화', 'BGE-M3 임베딩 → Neo4j 검색 → 유사도 0.62 이상 후보와 비교 근거 반환']}
+    ],
+    outcome: '새 Agent를 등록하기 전에 다른 부서의 유사 Agent와 기능을 비교할 수 있습니다.',
+    evidence: '직원은 설명문에서 추출된 등록 정보를 검토하고, 맵과 챗봇에서 기존 Agent를 탐색합니다. 경영진은 대시보드에서 조직별 Agent 분포를 확인합니다.'
+  },
   "hansol": {
     "headline": "영업 준비 자동화에서 정보 탐색 지원으로.\n인터뷰를 통해 풀어야 할 문제부터 바꿨습니다.",
     "summary": "제품 정보, 소비자 반응, 업계 뉴스를 오가던 탐색 과정을 하나의 서비스로 연결했습니다. 현업 인터뷰부터 데이터 수집·DB 구축·Agentic RAG와 배포까지, 5인 팀장으로 개발을 조율했습니다.",

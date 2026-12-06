@@ -414,3 +414,67 @@ footer,.hero-bottom{font-size:12px}
   .case-layout .hansol-work-row{min-height:0;padding:26px 0}
   .case-layout .hansol-work-row>ul,.case-layout .hansol-work-action{margin-left:0}
 }
+.engineering-note { margin: 2rem 0; max-width: 78ch; }
+.engineering-note h3 { margin: 0 0 .5rem; }
+.engineering-note p { margin: 0; line-height: 1.85; word-break: keep-all; overflow-wrap: anywhere; }
+
+.section-page > .contact {
+  grid-template-columns: minmax(0, 44rem);
+  align-content: center;
+  gap: clamp(1.75rem, 4vw, 3rem);
+  padding-block: clamp(3rem, 8vw, 7rem);
+}
+@media (min-width: 768px) {
+  .section-page > .contact {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: clamp(3rem, 7vw, 6.25rem);
+    align-items: center;
+  }
+}
+.contact h1 { font-size: clamp(3rem, 8vw, 7rem); line-height: 1; margin: 0; }
+.contact-directory { width: 100%; margin: 0; border-top: 1px solid var(--border); }
+.contact-directory > div {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  align-items: center;
+  column-gap: clamp(.75rem, 2vw, 1.25rem);
+  min-height: 4rem;
+  padding-block: .75rem;
+  border-bottom: 1px solid var(--border);
+}
+.contact-directory dt { display: grid; place-items: center; width: 2rem; height: 2rem; font-size: 1.25rem; line-height: 1; }
+.linkedin-mark { display: inline-grid; place-items: center; width: 1.25rem; height: 1.25rem; border-radius: .15rem; background: #0a66c2; color: white; font: bold 1rem/1 Arial, sans-serif; }
+.contact-directory dd { min-width: 0; margin: 0; line-height: 1.5; overflow-wrap: anywhere; }
+.contact-directory a { display: inline-flex; gap: .5rem; align-items: center; }
+.contact .contact-linkedin { text-decoration: underline; text-underline-offset: .2em; }
+
+.hero-actions .primary-button:hover { background: var(--navy); }
+@media (hover: hover) {
+  .hero-actions .primary-button { transition: background-color .2s ease; }
+  .hero-actions .primary-button:hover { background-color: var(--blue); }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .projects .featured:hover {
+    box-shadow: 0 0 0 2px var(--blue), 0 18px 36px rgb(15 34 58 / 17%);
+  }
+  .projects .project-card:hover {
+    box-shadow: 0 18px 36px rgb(15 34 58 / 17%);
+  }
+  .projects :is(.featured, .project-card):hover .project-cta { color: var(--blue); }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .projects :is(.featured, .project-card):hover { transform: translateY(-7px); }
+}
+.projects :is(.featured, .project-card):focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 3px;
+}
+
+.projects .project-grid .project-card {
+  box-sizing: border-box;
+  padding: clamp(18px, 2vw, 26px);
+}
+
+.featured-hansol .metrics { display: grid; grid-template-columns: repeat(2, max-content); gap: clamp(.6rem, 2vw, 1.5rem); }
+@media (max-width: 480px) { .featured-hansol .metric strong { font-size: clamp(1rem, 4.8vw, 1.4rem); } }

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 810" role="img">
+<title>Agent 중심 그래프 데이터 모델 · 제공 도식 기준</title>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M0 0L10 5L0 10Z" fill="context-stroke"/>
+</marker>
+</defs>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Pretendard,Malgun Gothic,sans-serif" fill="#18202c">
+<path d="M549.832302469478 367.2542955702812L271.0296317456797 203.25272455628217" fill="none" stroke="#4764df" stroke-width="1.6"  marker-end="url(#arrow)"/>
+<text x="403.2" y="276" text-anchor="middle" font-size="12" font-weight="600" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">BELONGS_TO · JOINT_WITH</text>
+<path d="M210.24481174143915 166.57098017534295L115.60533649451973 107.95556324821868" fill="none" stroke="#4764df" stroke-width="1.6"  marker-end="url(#arrow)"/>
+<text x="159.39999999999998" y="130.07999999999998" text-anchor="middle" font-size="12" font-weight="600" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">PART_OF</text>
+<path d="M561.4594007797073 355.3142091135762L421.07033062658684 130.5339563403216" fill="none" stroke="#2c9b68" stroke-width="1.6"  marker-end="url(#arrow)"/>
+<text x="487.44" y="231.79999999999998" text-anchor="middle" font-size="12" font-weight="600" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">SUPPORTS</text>
+<path d="M598.3142061667711 355.17400709982985L736.1625307998926 130.6781641258893" fill="none" stroke="#2c9b68" stroke-width="1.6"  marker-end="url(#arrow)"/>
+<text x="671" y="231.79999999999998" text-anchor="middle" font-size="12" font-weight="600" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">TARGETS</text>
+<path d="M926.9713357916423 217.75554361836348L1007.4009117571678 118.02286942111186" fill="none" stroke="#2c9b68" stroke-width="1.6"  marker-end="url(#arrow)"/>
+<text x="970" y="159.39999999999998" text-anchor="middle" font-size="12" font-weight="600" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">CLASSIFIED_AS</text>
+<path d="M612.1444415533853 371.15316363854174L871.9371458308037 259.2424602574999" fill="none" stroke="#ec4954" stroke-width="1.6"  marker-end="url(#arrow)"/>
+<text x="749" y="307.2" text-anchor="middle" font-size="12" font-weight="600" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">PROVIDES_FEATURE</text>
+<path d="M614.9818875006353 386.12585385059515L979.0186299993466 397.8419788965307" fill="none" stroke="#ec4954" stroke-width="1.6"  marker-end="url(#arrow)"/>
+<text x="806.2" y="387.28" text-anchor="middle" font-size="12" font-weight="600" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">HAS_CONTENT</text>
+<path d="M613.4016270072217 395.4561614979129L1005.6440407925719 518.2450910307182" fill="none" stroke="#898c98" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<text x="819.2" y="454.88" text-anchor="middle" font-size="12" font-weight="600" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">USED_BY</text>
+<path d="M610.132428487501 402.80552592443246L989.0066449842847 626.6857447634409" fill="none" stroke="#898c98" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<text x="808.8" y="515.2" text-anchor="middle" font-size="12" font-weight="600" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">HANDLES</text>
+<path d="M602.4229706432548 411.8739723065225L823.9363730526524 677.3581999132912" fill="none" stroke="#898c98" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<text x="718.84" y="546.4" text-anchor="middle" font-size="12" font-weight="600" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">READS · 264</text>
+<path d="M589.6283487334236 418.6495899034086L667.0965555884785 689.3889932422082" fill="none" stroke="#4764df" stroke-width="1.6"  marker-end="url(#arrow)"/>
+<text x="630.44" y="556.28" text-anchor="middle" font-size="12" font-weight="600" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">HAS_KPI</text>
+<path d="M570.0973753394211 418.56989759936266L490.18555679373833 689.470962469227" fill="none" stroke="#4764df" stroke-width="1.6"  marker-end="url(#arrow)"/>
+<text x="528" y="556.28" text-anchor="middle" font-size="12" font-weight="600" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">RUNS_ON</text>
+<path d="M553.8089394754307 408.2169840547464L333.939376539557 603.1196735436894" fill="none" stroke="#ec4954" stroke-width="1.6"  marker-end="url(#arrow)"/>
+<text x="438.03999999999996" y="505.84000000000003" text-anchor="middle" font-size="12" font-weight="600" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">SAME_FUNCTION · INCLUDES</text>
+<path d="M546.2536776402418 394.2836268339094L116.71050299860845 512.4511266851217" fill="none" stroke="#898c98" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<text x="321.03999999999996" y="451.24" text-anchor="middle" font-size="12" font-weight="600" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">OWNED_BY</text>
+<path d="M545.0021844963197 384.6089629552661L257.9977530894997 381.40220953172627" fill="none" stroke="#4764df" stroke-width="1.6"  marker-end="url(#arrow)"/>
+<text x="393.84000000000003" y="377.92" text-anchor="middle" font-size="12" font-weight="600" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">USES_SYSTEM · 244</text>
+<path d="M880.0676891989028 693.5314372720568L985.9875196811286 656.7962359487416" fill="none" stroke="#898c98" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<text x="936.96" y="668.8" text-anchor="middle" font-size="12" font-weight="600" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">HAS_CLASS</text>
+<path d="M96.85759485904393 490.3100666614063L224.71790243069768 217.59536000541064" fill="none" stroke="#4764df" stroke-width="1.6"  marker-end="url(#arrow)"/>
+<text x="164.16" y="341.76" text-anchor="middle" font-size="12" font-weight="600" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">MEMBER_OF</text>
+<path d="M387 70c-38 -68 68 -68 34 -1" fill="none" stroke="#2c9b68" stroke-width="1.6"  marker-end="url(#arrow)"/>
+<text x="462" y="52" text-anchor="middle" font-size="11" font-weight="400" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">BROADER</text>
+<path d="M740 70c-38 -68 68 -68 34 -1" fill="none" stroke="#2c9b68" stroke-width="1.6"  marker-end="url(#arrow)"/>
+<text x="815" y="52" text-anchor="middle" font-size="11" font-weight="400" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">BROADER</text>
+<path d="M1015 60c-38 -68 68 -68 34 -1" fill="none" stroke="#2c9b68" stroke-width="1.6"  marker-end="url(#arrow)"/>
+<text x="1090" y="42" text-anchor="middle" font-size="11" font-weight="400" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">BROADER</text>
+<circle cx="580" cy="385" r="34" fill="#ec4954"/>
+<text x="580" y="389" font-size="12" font-weight="700" fill="white" text-anchor="middle">Agent</text>
+<text x="580" y="439" text-anchor="middle" font-size="15" font-weight="600" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">137</text>
+<circle cx="240" cy="185" r="34" fill="#4764df"/>
+<text x="240" y="189" font-size="12" font-weight="700" fill="white" text-anchor="middle">Org</text>
+<text x="240" y="239" text-anchor="middle" font-size="15" font-weight="600" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">67</text>
+<circle cx="85" cy="89" r="34" fill="#4764df"/>
+<text x="85" y="93" font-size="12" font-weight="700" fill="white" text-anchor="middle">CIC</text>
+<text x="85" y="143" text-anchor="middle" font-size="15" font-weight="600" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">3</text>
+<circle cx="402" cy="100" r="34" fill="#2c9b68"/>
+<text x="402" y="104" font-size="12" font-weight="700" fill="white" text-anchor="middle">Process</text>
+<text x="402" y="154" text-anchor="middle" font-size="15" font-weight="600" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">449</text>
+<circle cx="755" cy="100" r="34" fill="#2c9b68"/>
+<text x="755" y="104" font-size="12" font-weight="700" fill="white" text-anchor="middle">TargetType</text>
+<text x="755" y="154" text-anchor="middle" font-size="15" font-weight="600" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">61</text>
+<circle cx="1030" cy="90" r="34" fill="#2c9b68"/>
+<text x="1030" y="94" font-size="12" font-weight="700" fill="white" text-anchor="middle">Function</text>
+<text x="1030" y="144" text-anchor="middle" font-size="15" font-weight="600" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">158</text>
+<circle cx="905" cy="245" r="34" fill="#ec4954"/>
+<text x="905" y="249" font-size="12" font-weight="700" fill="white" text-anchor="middle">Feature</text>
+<text x="905" y="299" text-anchor="middle" font-size="15" font-weight="600" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">654</text>
+<circle cx="1015" cy="399" r="34" fill="#ec4954"/>
+<text x="1015" y="403" font-size="12" font-weight="700" fill="white" text-anchor="middle">Content</text>
+<text x="1015" y="453" text-anchor="middle" font-size="15" font-weight="600" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">137</text>
+<circle cx="1040" cy="529" r="34" fill="#898c98"/>
+<text x="1040" y="533" font-size="12" font-weight="700" fill="white" text-anchor="middle">Role</text>
+<text x="1040" y="583" text-anchor="middle" font-size="15" font-weight="600" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">22</text>
+<circle cx="1020" cy="645" r="34" fill="#898c98"/>
+<text x="1020" y="649" font-size="12" font-weight="700" fill="white" text-anchor="middle">DataClass</text>
+<text x="1020" y="699" text-anchor="middle" font-size="15" font-weight="600" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">5</text>
+<circle cx="847" cy="705" r="34" fill="#898c98"/>
+<text x="847" y="709" font-size="12" font-weight="700" fill="white" text-anchor="middle">Dataset</text>
+<text x="847" y="759" text-anchor="middle" font-size="15" font-weight="600" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">111</text>
+<circle cx="677" cy="724" r="34" fill="#4764df"/>
+<text x="677" y="728" font-size="12" font-weight="700" fill="white" text-anchor="middle">KPI</text>
+<text x="677" y="778" text-anchor="middle" font-size="15" font-weight="600" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">134</text>
+<circle cx="480" cy="724" r="34" fill="#4764df"/>
+<text x="480" y="728" font-size="12" font-weight="700" fill="white" text-anchor="middle">Platform</text>
+<text x="480" y="778" text-anchor="middle" font-size="15" font-weight="600" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">10</text>
+<circle cx="307" cy="627" r="34" fill="#ec4954"/>
+<text x="307" y="631" font-size="12" font-weight="700" fill="white" text-anchor="middle">Agent</text>
+<text x="307" y="681" text-anchor="middle" font-size="15" font-weight="600" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">비교 대상</text>
+<circle cx="82" cy="522" r="34" fill="#898c98"/>
+<text x="82" y="526" font-size="12" font-weight="700" fill="white" text-anchor="middle">Person</text>
+<text x="82" y="576" text-anchor="middle" font-size="15" font-weight="600" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">105</text>
+<circle cx="222" cy="381" r="34" fill="#4764df"/>
+<text x="222" y="385" font-size="12" font-weight="700" fill="white" text-anchor="middle">System</text>
+<text x="222" y="435" text-anchor="middle" font-size="15" font-weight="600" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">179</text>
+<text x="575" y="794" text-anchor="middle" font-size="14" font-weight="400" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">Agent 간 판정 JUDGED 9,316 · SAME_FUNCTION 11 · INCLUDES 9 · REPLACES 5</text>
+<text x="402" y="170" text-anchor="middle" font-size="12" fill="#475365" stroke="white" paint-order="stroke" stroke-width="3">APQC PCF · 레벨 1–3</text>
+<text x="755" y="170" text-anchor="middle" font-size="12" fill="#475365" stroke="white" paint-order="stroke" stroke-width="3">처리 대상 · 13 → 48</text>
+<text x="1030" y="160" text-anchor="middle" font-size="12" fill="#475365" stroke="white" paint-order="stroke" stroke-width="3">기능 · 10 → 39 → 109</text>
+<text x="905" y="315" text-anchor="middle" font-size="12" fill="#475365" stroke="white" paint-order="stroke" stroke-width="3">기능 문장 + 벡터</text>
+<text x="1015" y="469" text-anchor="middle" font-size="12" fill="#475365" stroke="white" paint-order="stroke" stroke-width="3">재작성 문단 + 검색 벡터</text>
+<text x="847" y="775" text-anchor="middle" font-size="12" fill="#475365" stroke="white" paint-order="stroke" stroke-width="3">전사 / 조직 / 공용</text>
+<text x="1020" y="715" text-anchor="middle" font-size="12" fill="#475365" stroke="white" paint-order="stroke" stroke-width="3">공개 ~ 개인정보</text>
+<text x="222" y="451" text-anchor="middle" font-size="12" fill="#475365" stroke="white" paint-order="stroke" stroke-width="3">표준 시스템 이름</text>
+<text x="1040" y="599" text-anchor="middle" font-size="12" fill="#475365" stroke="white" paint-order="stroke" stroke-width="3">사용자 역할</text>
+</g>
+</svg>

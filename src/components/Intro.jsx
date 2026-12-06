@@ -40,9 +40,7 @@ export default function Intro({ children }) {
           >
             <div className="intro-orbit" aria-hidden="true" />
             <div className="intro-content">
-              <motion.p className="intro-label" initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}>
-                <span className="blue-dot" /> AI / AX PORTFOLIO
-              </motion.p>
+              
               <motion.h1 initial={{ opacity: 0, y: 22 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}>
                 Yu Halyn<span>.</span>
               </motion.h1>

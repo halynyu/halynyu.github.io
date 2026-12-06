@@ -1,2 +1,12 @@
-import SectionLabel from '../components/SectionLabel';import ContactLink from '../components/ContactLink';import {Reveal} from '../components/ui';import {site} from '../data/site';
-export default function Contact(){return <section id="contact" className="contact container"><Reveal><SectionLabel>CONTACT</SectionLabel><h2>Contact<span className="title-dot">.</span></h2><p>YU HALYN<br/>AI / AX PORTFOLIO</p></Reveal><Reveal className="contact-links"><ContactLink label="Email" url={site.email?`mailto:${site.email}`:''}/><ContactLink label="GitHub" url={site.github}/><ContactLink label="LinkedIn" url={site.linkedin}/><ContactLink label="Resume" url={site.resume?`${import.meta.env.BASE_URL}${site.resume}`:''} download/></Reveal></section>}
+import { site } from '../data/site';
+
+export default function Contact() {
+  return <section className="contact container">
+    <h1>Contact<span className="title-dot">.</span></h1>
+    <dl className="contact-directory">
+      <div><dt><span aria-hidden="true">✉️</span><span className="sr-only">이메일</span></dt><dd>{site.email}</dd></div>
+      <div><dt><span aria-hidden="true">📱</span><span className="sr-only">휴대폰</span></dt><dd>{site.phone}</dd></div>
+      <div><dt><span className="linkedin-mark" aria-hidden="true">in</span><span className="sr-only">소셜 프로필</span></dt><dd><a className="contact-linkedin" href={site.linkedin}>LinkedIn</a></dd></div>
+    </dl>
+  </section>;
+}

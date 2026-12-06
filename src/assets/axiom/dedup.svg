@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 680" role="img">
+<title>AXIOM 중복 탐색 · 제공 도식 기준</title>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M0 0L10 5L0 10Z" fill="context-stroke"/>
+</marker>
+</defs>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Pretendard,Malgun Gothic,sans-serif" fill="#18202c">
+<rect x="15" y="15" width="1090" height="140" rx="6" fill="none" stroke="#525b67" stroke-dasharray="6 4"/>
+<text x="30" y="39" text-anchor="start" font-size="16" font-weight="700" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">사전 준비 · 일괄 적재</text>
+<rect x="15" y="175" width="848" height="308" rx="6" fill="none" stroke="#525b67" stroke-dasharray="6 4"/>
+<text x="30" y="199" text-anchor="start" font-size="16" font-weight="700" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">신규 Agent 등록 · POST /agents · FastAPI</text>
+<rect x="15" y="510" width="1090" height="150" rx="6" fill="none" stroke="#525b67" stroke-dasharray="6 4"/>
+<text x="30" y="534" text-anchor="start" font-size="16" font-weight="700" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">등록 뒤 · Spring Boot · 등록자</text>
+<rect x="32" y="61" width="247" height="70" rx="10" fill="#f0f2f4" stroke="#adb5c0"/>
+<text x="155.5" y="89" text-anchor="middle" font-size="16" font-weight="700" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">분류표 만들기</text>
+<text x="155.5" y="112" text-anchor="middle" font-size="13" font-weight="400" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">기능 109 · 대상 48 · 업무 362</text>
+<rect x="301" y="61" width="247" height="70" rx="10" fill="#e4f4e8" stroke="#55ab70"/>
+<text x="424.5" y="89" text-anchor="middle" font-size="16" font-weight="700" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">기존 Agent 137개 적재</text>
+<text x="424.5" y="112" text-anchor="middle" font-size="13" font-weight="400" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">재작성 → 임베딩 → 저장</text>
+<rect x="570" y="61" width="247" height="70" rx="10" fill="#f0f2f4" stroke="#adb5c0"/>
+<text x="693.5" y="89" text-anchor="middle" font-size="16" font-weight="700" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">초안 칸 · 판정 라벨</text>
+<text x="693.5" y="112" text-anchor="middle" font-size="13" font-weight="400" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">판정 라벨 v2 → JUDGED</text>
+<rect x="839" y="61" width="247" height="70" rx="10" fill="#f0f2f4" stroke="#adb5c0"/>
+<text x="962.5" y="89" text-anchor="middle" font-size="16" font-weight="700" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">메타데이터 더미</text>
+<text x="962.5" y="112" text-anchor="middle" font-size="13" font-weight="400" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">데이터 출처 · 담당자 · 등급</text>
+<rect x="29" y="231" width="192" height="70" rx="10" fill="#f0f2f4" stroke="#adb5c0"/>
+<text x="125" y="259" text-anchor="middle" font-size="16" font-weight="700" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">1 등록 요청</text>
+<text x="125" y="282" text-anchor="middle" font-size="13" font-weight="400" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">raw_text · agent_id</text>
+<rect x="239" y="231" width="192" height="70" rx="10" fill="#f0f2f4" stroke="#adb5c0"/>
+<text x="335" y="259" text-anchor="middle" font-size="16" font-weight="700" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">2 필드 분류</text>
+<text x="335" y="282" text-anchor="middle" font-size="13" font-weight="400" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">split_fields · normalize</text>
+<rect x="449" y="231" width="192" height="70" rx="10" fill="#fff5d2" stroke="#d6a62b"/>
+<text x="545" y="259" text-anchor="middle" font-size="16" font-weight="700" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">3 재작성 · Qwen</text>
+<text x="545" y="282" text-anchor="middle" font-size="13" font-weight="400" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">목적 · 입출력 · 기능 · 시스템</text>
+<rect x="659" y="231" width="192" height="70" rx="10" fill="#e4f4e8" stroke="#55ab70"/>
+<text x="755" y="259" text-anchor="middle" font-size="16" font-weight="700" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">4 임베딩 · BGE-M3</text>
+<text x="755" y="282" text-anchor="middle" font-size="13" font-weight="400" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">검색 문단 + 기능별 벡터</text>
+<rect x="29" y="361" width="192" height="70" rx="10" fill="#f0f2f4" stroke="#adb5c0"/>
+<text x="125" y="389" text-anchor="middle" font-size="16" font-weight="700" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">8 응답</text>
+<text x="125" y="412" text-anchor="middle" font-size="13" font-weight="400" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">후보 · 비교 근거 · 분류 후보</text>
+<rect x="239" y="361" width="192" height="70" rx="10" fill="#f0eafb" stroke="#a582d3"/>
+<text x="335" y="389" text-anchor="middle" font-size="16" font-weight="700" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">7 중복 후보 검색</text>
+<text x="335" y="412" text-anchor="middle" font-size="13" font-weight="400" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">유사도 ≥ 0.62 · 10개씩</text>
+<rect x="449" y="361" width="192" height="70" rx="10" fill="#fff5d2" stroke="#d6a62b"/>
+<text x="545" y="389" text-anchor="middle" font-size="16" font-weight="700" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">6 분류 칸 선택</text>
+<text x="545" y="412" text-anchor="middle" font-size="13" font-weight="400" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">기능·대상 10개 / 업무 후보 5개</text>
+<rect x="659" y="361" width="192" height="70" rx="10" fill="#e6ebff" stroke="#708bde"/>
+<text x="755" y="389" text-anchor="middle" font-size="16" font-weight="700" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">5 Neo4j 저장</text>
+<text x="755" y="412" text-anchor="middle" font-size="13" font-weight="400" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">Agent · Content · Feature</text>
+<path d="M221 266h17" fill="none" stroke="#474e59" stroke-width="1.6"  marker-end="url(#arrow)"/>
+<path d="M239 396h-17" fill="none" stroke="#474e59" stroke-width="1.6"  marker-end="url(#arrow)"/>
+<path d="M431 266h17" fill="none" stroke="#474e59" stroke-width="1.6"  marker-end="url(#arrow)"/>
+<path d="M449 396h-17" fill="none" stroke="#474e59" stroke-width="1.6"  marker-end="url(#arrow)"/>
+<path d="M641 266h17" fill="none" stroke="#474e59" stroke-width="1.6"  marker-end="url(#arrow)"/>
+<path d="M659 396h-17" fill="none" stroke="#474e59" stroke-width="1.6"  marker-end="url(#arrow)"/>
+<path d="M755 301v59" fill="none" stroke="#474e59" stroke-width="1.6"  marker-end="url(#arrow)"/>
+<path d="M850 396H917" fill="none" stroke="#474e59" stroke-width="1.6"  marker-end="url(#arrow)"/>
+<path d="M1004 155V257" fill="none" stroke="#474e59" stroke-width="1.6"  marker-end="url(#arrow)"/>
+<rect x="919" y="259" width="174" height="70" rx="10" fill="#e6ebff" stroke="#708bde"/>
+<text x="1006" y="287" text-anchor="middle" font-size="16" font-weight="700" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">Neo4j</text>
+<text x="1006" y="310" text-anchor="middle" font-size="13" font-weight="400" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">그래프 + 검색 벡터</text>
+<path d="M125 431V565" fill="none" stroke="#474e59" stroke-width="1.6"  marker-end="url(#arrow)"/>
+<rect x="32" y="568" width="247" height="70" rx="10" fill="#f0f2f4" stroke="#adb5c0"/>
+<text x="155.5" y="596" text-anchor="middle" font-size="16" font-weight="700" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">Spring Boot 등록 화면</text>
+<text x="155.5" y="619" text-anchor="middle" font-size="13" font-weight="400" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">후보 · 근거 · 분류 확인</text>
+<rect x="301" y="568" width="247" height="70" rx="10" fill="#e6ebff" stroke="#708bde"/>
+<text x="424.5" y="596" text-anchor="middle" font-size="16" font-weight="700" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">업무 칸 고르기</text>
+<text x="424.5" y="619" text-anchor="middle" font-size="13" font-weight="400" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">등록자가 선택한 분류 저장</text>
+<rect x="570" y="568" width="247" height="70" rx="10" fill="#f0eafb" stroke="#a582d3"/>
+<text x="693.5" y="596" text-anchor="middle" font-size="16" font-weight="700" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">다음 후보 보기</text>
+<text x="693.5" y="619" text-anchor="middle" font-size="13" font-weight="400" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">같은 하한선 · 페이지당 10건</text>
+<rect x="839" y="568" width="247" height="70" rx="10" fill="#f0f2f4" stroke="#adb5c0"/>
+<text x="962.5" y="596" text-anchor="middle" font-size="16" font-weight="700" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">재등록</text>
+<text x="962.5" y="619" text-anchor="middle" font-size="13" font-weight="400" fill="#18202c" stroke="white" stroke-width="3" paint-order="stroke">동일 ID · 수정한 분류 유지</text>
+</g>
+</svg>

@@ -1,4 +1,13 @@
 export const development = {
+  axiom: {
+    personal: true,
+    summary: "팀 리더 / Infra / AI · Agent 등록·중복 탐색과 EKS 배포",
+    modules: [
+      {name: "팀 리더", work: "5인 팀 프로젝트 리딩"},
+      {name: "Infra", work: "GitHub Actions · ECR · EKS 배포"},
+      {name: "AI", work: "등록 정보 추출 · 유사 Agent 검색"}
+    ]
+  },
   "hansol": {
     "personal": true,
     "summary": "크롤러 · ERD/DB · LangGraph Agentic RAG 직접 개발",
@@ -149,7 +158,7 @@ export const development = {
   },
   "skalapse": {
     "personal": false,
-    "summary": "강의 맥락 기반 AI 답변 · 마인드맵 · 복습 · 로컬 AI 운영",
+    "summary": "평균 응답 시간 107초 → 60초(약 44% 단축) · 자동화 테스트 179개로 분기 검증",
     "headline": "수업의 흐름을 놓치지 않고,\n각자의 속도로 질문하고 복습하는 학습 공간.",
     "description": "학생이 보고 있는 교안·실습 자료와 강사의 음성 전사, 최근 대화를 함께 구성해 로컬 AI가 답변합니다. 수업 중 생성되는 마인드맵과 저장한 질문을 복습으로 연결합니다.",
     "modules": [

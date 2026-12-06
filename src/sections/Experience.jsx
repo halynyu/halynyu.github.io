@@ -16,7 +16,7 @@ export default function Experience({embedded=false}) {
           </div>
           <div className="experience-map">
             <div className="career-column">
-              <h3 className="experience-group-label">학업 · 연구 · 실무 <span>시간순</span></h3>
+              <h3 className="experience-group-label">학업 · 연구 · 실무 <span>최신순</span></h3>
               <ol className="career-track">
                 {experienceOverview.timeline.map(item => (
                   <li key={item.id} className="career-stop">
@@ -31,7 +31,7 @@ export default function Experience({embedded=false}) {
               </ol>
             </div>
             <div className="learning-column">
-              <h3 className="experience-group-label">교육 · 활동 <span>확인된 기간순</span></h3>
+              <h3 className="experience-group-label">교육 · 활동 <span>최신순</span></h3>
               <ul className="learning-list">
                 {experienceOverview.activities.map(item => (
                   <li key={item.id}>

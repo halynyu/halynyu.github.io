@@ -8,6 +8,7 @@ import { projects } from '../data/projects';
 import { caseStudies } from '../data/caseStudies';
 import { development } from '../data/development';
 import { detailContent } from '../data/detailContent';
+import { engineeringNotes } from '../data/engineeringNotes';
 import SectionLabel from '../components/SectionLabel';
 import Tag from '../components/Tag';
 import { Asset, Reveal } from '../components/ui';
@@ -15,6 +16,12 @@ import { Asset, Reveal } from '../components/ui';
 const assets = import.meta.glob('../assets/**/*', {query:'?url',import:'default',eager:true});
 const exists = path => Boolean(assets[`../assets/${path}`]);
 function galleryFor(p) {
+  if (p.architectureImage) return [
+    {path:p.architectureImage,label:'시스템',caption:'AXIOM 시스템 아키텍처'},
+    {path:'axiom/graph-model.svg',label:'그래프 모델',caption:'Agent 중심의 조직·업무·기능·메타데이터 관계'},
+    {path:'axiom/dedup.svg',label:'중복 탐색',caption:'제공된 단건 등록 설계 기준 · 데이터 적재부터 중복 후보 검토까지'},
+    {path:'axiom/chatbot.svg',label:'챗봇',caption:'LangGraph 실행 흐름 · 질문 분기, 도구 호출, 답변 재검사'}
+  ];
   if (p.id === 'hansol') return [
     {path:p.image,label:'홈',caption:'홈 · 소비자 동향 / 뉴스 / 세일즈 메모'},
     {path:'hansol/integrated-search.png',label:'통합 검색',caption:'통합 검색 · 제품 / 게시글 / 뉴스'},
@@ -54,6 +61,8 @@ export default function ProjectDetail() {
       <div className="hansol-overview">
         <dl className="hansol-facts">
           {p.organization&&<div><dt>{id==='hansol'?'회사 · 직무':'프로젝트'}</dt><dd>{p.organization}</dd></div>}
+          {p.topic&&<div><dt>프로젝트 주제</dt><dd>{p.topic}</dd></div>}
+          {p.client&&<div><dt>발주처</dt><dd>{p.client}</dd></div>}
           {p.period&&<div><dt>프로젝트 기간</dt><dd>{p.period}</dd></div>}
           {p.fullTitle&&<div><dt>연구명</dt><dd>{p.fullTitle}</dd></div>}
           {!p.organization&&<div><dt>분석 대상</dt><dd>KOH 식각 공정 · Spec Margin</dd></div>}
@@ -71,15 +80,19 @@ export default function ProjectDetail() {
     {active&&<section className="hansol-screen-page" aria-label="프로젝트 화면 및 자료"><Reveal>
       {gallery.length>1?<div className="screen-switch" role="group" aria-label="구현 화면 선택">{gallery.map((item,i)=><button key={item.path} type="button" aria-pressed={screen===i} onClick={()=>setScreen(i)}>{item.label}</button>)}</div>:<h2 className="detail-gallery-title">{active.label}</h2>}
       <figure className="evidence-figure"><div className="screen-image-stage"><Asset className="case-cover" path={active.path} alt={active.caption||p.title}/></div><figcaption aria-live="polite">{active.caption}</figcaption></figure>
+      {p.architectureImage && <a className="architecture-open" target="_blank" rel="noreferrer" href={assets[`../assets/${active.path}`] || active.path}>크게 보기 ↗</a>}
     </Reveal></section>}
-    {id==='hansol'&&p.metrics&&<Reveal className="hansol-results hansol-results-section"><h2>주요 성과</h2><div className="hansol-results-grid">{p.metrics.map(([value,label])=><div className="hansol-result" key={label}><span>{label}</span><strong>{value.split(' → ')[0]}<span aria-hidden="true"> → </span><em>{value.split(' → ')[1]}</em></strong></div>)}</div>{p.metricsNote&&<p>{p.metricsNote}</p>}</Reveal>}
-    <section className="hansol-work-page" aria-label={copy?.heading||'핵심 구현 및 협업'}>
+    {id==='hansol'&&p.metrics&&<Reveal className="hansol-results hansol-results-section"><h2>주요 성과</h2><div className="hansol-results-grid">{p.metrics.map(([value,label])=><div className="hansol-result" key={label}><span>{label}</span><strong>{value.includes(' → ')?<>{value.split(' → ')[0]}<span aria-hidden="true"> → </span><em>{value.split(' → ')[1]}</em></>:value}</strong></div>)}</div>{p.metricsNote&&<p>{p.metricsNote}</p>}</Reveal>}
+    <section className="hansol-work-page" aria-label={copy?.heading||(id==='axiom'?'AI 아키텍처':'핵심 구현 및 협업')}>
       <h2 className="hansol-work-heading">{copy?.heading||'핵심 구현 · 협업'}</h2>
       {story.chapters.map((chapter,index)=><div className="hansol-work-row" key={chapter.title}>
         <div className="hansol-work-title"><span>{String(index+1).padStart(2,'0')}</span><h3>{chapter.title}</h3></div>
         <ul>{chapter.overview.map(item=><li key={item}>{item}</li>)}</ul>
         <div className="hansol-work-action">{(chapter.images||chapter.code)&&<button type="button" className="architecture-open" aria-haspopup="dialog" onClick={()=>setArchitecture(chapter)}>{chapter.code?'코드 보기':id==='alk'?'연구 자료 보기':id==='skalapse'?'구현 화면 보기':'아키텍처 보기'} <ArrowRight size={17} aria-hidden="true"/></button>}</div>
       </div>)}
+      {engineeringNotes[id]?.map(({title, body}) => <article className="engineering-note" key={title}>
+        <h3>{title}</h3><p>{body}</p>
+      </article>)}
     </section>
     <div className="case-ending-page">
       <Reveal className="case-outcome"><SectionLabel>OUTCOME</SectionLabel><h2>{story.outcome}</h2>{story.evidence&&<p>{story.evidence}</p>}{story.outcomeItems&&<ul className="meeting-outcomes">{story.outcomeItems.map(item=><li key={item.title}><h3>{item.title}</h3><p>{item.result}</p></li>)}</ul>}</Reveal>

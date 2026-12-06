@@ -28,6 +28,11 @@ export const projects = [
       [
         "5분 → 1분",
         "정보 탐색 시간 단축"
+      ],
+      [
+        "후속 미팅",
+        "한솔PNS · 한솔홈데코 인사·전산 담당자와 서비스 활용 방향 논의",
+        ""
       ]
     ],
     "period": "2026.05.26 — 2026.06.23",
@@ -118,8 +123,24 @@ export const projects = [
     ]
   },
   {
+    id: "axiom",
+    order: "03", featured: true, visualHeading: "AGENT MAP", visualCaption: "발주처 · SK텔레콤(SKT)",
+    category: "AI / AX",
+    filters: ["AI/AX", "LLM", "Backend"],
+    title: "AXIOM",
+    topic: "온톨로지 기반 Agent Map",
+    subtitle: "조직·업무·기능의 관계를 따라 사내 Agent를 탐색하고 유사한 기능을 비교합니다.",
+    organization: "SKALA 4기 최종 프로젝트 · Team OX",
+    client: "SK텔레콤(SKT)",
+    role: "5인 팀 · 팀 리더 / Infra / AI",
+    tech: ["AWS EKS", "GitHub Actions", "Docker", "Neo4j", "FastAPI"],
+    image: "https://raw.githubusercontent.com/sk-axiom/.github/main/profile/images/axiom_logo.png",
+    architectureImage: "https://raw.githubusercontent.com/sk-axiom/.github/main/profile/images/system_architecture.png",
+    externalLinks: [{label: "GitHub · 프로젝트 소개", url: "https://github.com/sk-axiom"}]
+  },
+  {
     "id": "adam",
-    "order": "03",
+    "order": "04",
     "category": "COMPUTER VISION",
     "filters": [
       "Computer Vision"
@@ -173,7 +194,7 @@ export const projects = [
   },
   {
     "id": "skalapse",
-    "order": "04",
+    "order": "05",
     "category": "AI / EDUCATION",
     "filters": [
       "AI/AX",
@@ -212,7 +233,7 @@ export const projects = [
   },
   {
     "id": "boachat",
-    "order": "05",
+    "order": "06",
     "category": "LLM",
     "filters": [
       "LLM",
@@ -248,7 +269,7 @@ export const projects = [
   },
   {
     "id": "gemma",
-    "order": "06",
+    "order": "07",
     "category": "LLM",
     "filters": [
       "LLM",
@@ -299,7 +320,7 @@ export const projects = [
   },
   {
     "id": "deepchest",
-    "order": "07",
+    "order": "08",
     "category": "MULTIMODAL AI",
     "filters": [
       "Computer Vision",
@@ -334,7 +355,7 @@ export const projects = [
   },
   {
     "id": "koh",
-    "order": "08",
+    "order": "09",
     "category": "DATA / SIMULATION",
     "filters": [
       "Data"
@@ -361,7 +382,8 @@ export const projects = [
     "sources": [
       "KOH 프로젝트 outputs/process_window.svg · 제공 분석 그래프"
     ]
-  }
+  },
+
 ];
 
 export const filters = ["All","AI/AX","Research","Computer Vision","LLM","Backend","Data"];
