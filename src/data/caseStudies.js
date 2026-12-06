@@ -54,7 +54,7 @@ export const caseStudies = {
         ]
       },
       {
-        "title": "LangGraph 기반 검색·검증·재시도 흐름",
+        "title": "LangGraph 기반\n검색 • 검증 • 재시도 흐름",
         "images": [
           "hansol/agent-architecture.png"
         ],

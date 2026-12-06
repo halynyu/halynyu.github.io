@@ -92,7 +92,7 @@ export const projects = [
     "period": "2023.01 — 2024.11",
     "fullTitle": "Deep Learning Approaches for Identifying ALK-positive Tumors in Pathology Images",
     "organization": "Hongik University · M.S. Research",
-    "role": "교수 지도하 독립 연구 · 전처리/모델 비교/분류/시각화",
+    "role": "교수 지도下 독립 연구 · 전처리/모델 비교/분류/시각화",
     "problem": "Gigapixel 단위의 Whole Slide Image와 제한된 의료 데이터. 거대한 병리 이미지에서 종양 영역을 선별하고 ALK 양성 여부를 분류하는 접근이 필요했습니다.",
     "approach": "CLAM tumor probability ≥ 0.8인 patch를 선별했습니다. ResNet, MobileNet, CLIP, ViT, PLIP을 비교하고 병리 이미지에 특화된 PLIP을 최종 선택했습니다.",
     "pipeline": [
@@ -116,7 +116,7 @@ export const projects = [
       "research/accuracy-table.png"
     ],
     "reflection": "대규모 이미지에서 유효한 영역을 선별하고, 도메인에 맞는 표현을 선택하는 연구를 수행했습니다.",
-    "imageCaption": "기존 포트폴리오 p.12 · 실제 연구 결과 시각화",
+    "imageCaption": "연구 결과 시각화",
     "sources": [
       "halyn.pdf · pp.3, 10–12",
       "512차원 입력 및 정확도 수치: 사용자 설명과 결과 표"

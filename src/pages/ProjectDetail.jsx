@@ -89,9 +89,9 @@ export default function ProjectDetail() {
         <ul>{chapter.overview.map(item=><li key={item}>{item}</li>)}</ul>
         <div className="hansol-work-action">{(chapter.images||chapter.code)&&<button type="button" className="architecture-open" aria-haspopup="dialog" onClick={()=>setArchitecture(chapter)}>{chapter.code?'코드 보기':id==='alk'?'연구 자료 보기':id==='skalapse'?'구현 화면 보기':'아키텍처 보기'} <ArrowRight size={17} aria-hidden="true"/></button>}</div>
       </div>)}
-      {engineeringNotes[id]?.map(({title, body}) => <article className="engineering-note" key={title}>
+      {engineeringNotes[id]&&<div className="engineering-notes">{engineeringNotes[id].map(({title, body}) => <article className="engineering-note" key={title}>
         <h3>{title}</h3><p>{body}</p>
-      </article>)}
+      </article>)}</div>}
     </section>
     <div className="case-ending-page">
       <Reveal className="case-outcome"><SectionLabel>OUTCOME</SectionLabel><h2>{story.outcome}</h2>{story.evidence&&<p>{story.evidence}</p>}{story.outcomeItems&&<ul className="meeting-outcomes">{story.outcomeItems.map(item=><li key={item.title}><h3>{item.title}</h3><p>{item.result}</p></li>)}</ul>}</Reveal>
@@ -100,6 +100,6 @@ export default function ProjectDetail() {
         <Link className="next-project" to={`/projects/${next.id}`}><div><small>NEXT PROJECT</small><h3>{next.title}</h3></div><ArrowRight size={32}/></Link>
       </div>
     </div>
-    {architecture&&<ArchitectureModal chapter={architecture} onClose={()=>setArchitecture(null)}/>}
+    {architecture&&<ArchitectureModal chapter={architecture} fitImages={id==='alk'} onClose={()=>setArchitecture(null)}/>}
   </main>;
 }
